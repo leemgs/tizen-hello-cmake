@@ -8,10 +8,8 @@ Distribution:  Tizen
 Vendor:        Private
 Source0:       %{name}-%{version}.tar.gz
 
-BuildRequires:  python
 BuildRequires:  cmake
-BuildRequires:  gcc
-BuildRequires:  pkgconfig(tensorflow)
+BuildRequires:  gcc-c++
 
 %description
 hello world example
